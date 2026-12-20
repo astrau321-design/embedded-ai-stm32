@@ -1,0 +1,4 @@
+controller,rmse_rpm,settling_s,overshoot_rpm
+PID,23.9,1.1,1.74
+MPC,18.2,0.63,0.02
+DPC,19.98,1.28,0.0

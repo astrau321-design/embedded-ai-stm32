@@ -1,0 +1,8 @@
+# Mac development / board Linux side.
+# Core pipeline tests need only pytest; numpy+Pillow for real images;
+# tflite-runtime on the board, tensorflow only if needed on Mac.
+pytest>=7
+numpy>=1.24
+Pillow>=10
+# tflite-runtime>=2.14   # uncomment on the UNO Q (Linux ARM)
+# tensorflow>=2.14       # uncomment on Mac only if tflite-runtime unavailable
