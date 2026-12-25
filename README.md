@@ -8,6 +8,7 @@ systems & AI), built to prove one thing with measurements, not claims:
 |---|---|---|
 | [`uno-q-edge-ai-vision/`](uno-q-edge-ai-vision/) | Edge-AI vision on Qualcomm Linux (Arduino UNO Q) + deterministic decision loop on STM32U585 | Software ready & tested on Mac; board + USB camera loaned by school, on-target measurements pending |
 | [`dpc-stm32-benchmark/`](dpc-stm32-benchmark/) | Differentiable Predictive Control (neural network) vs PID vs MPC, pure-C inference for classic STM32 | Simulation done; C inference host-tested; flashing + DWT/RAM/Flash measurements pending Nucleo loan |
+| [`tinyml-quantized/`](tinyml-quantized/) | TinyML MLP trained from scratch, INT8 weight quantization, C weight export | Host simulation done 25 Dec 2026: 100% synthetic test accuracy float and INT8, weights 1,036 B → 324 B; no on-target claim |
 
 ## Honest status — read this first
 

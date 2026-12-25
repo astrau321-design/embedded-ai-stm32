@@ -1,0 +1,14 @@
+{
+  "dataset": "synthetic accelerometer-like windows, 50 Hz simulated, 1800 samples, 12 features, 3 classes",
+  "model": "MLP 12-16-3, ReLU, softmax",
+  "seed": 42,
+  "test_samples": 360,
+  "accuracy_float32": 1.0,
+  "accuracy_int8_weights_simulated": 1.0,
+  "weight_storage_float32_bytes": 1036,
+  "weight_storage_int8_bytes": 324,
+  "size_reduction_percent": 68.7,
+  "host_latency_us_per_inference_float": 20.5,
+  "host_latency_us_per_inference_int8_simulated": 19.4,
+  "note": "Host simulation only. No STM32/on-target measurement. INT8 = weight-only, dequantized on host, not a full integer kernel."
+}
