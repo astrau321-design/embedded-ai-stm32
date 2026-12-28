@@ -1,0 +1,36 @@
+{
+  "simulation_only": true,
+  "on_target_claim": false,
+  "duration_s": 10.0,
+  "sensor_hz": 100,
+  "samples": 1000,
+  "processed": 1000,
+  "drops": 0,
+  "deadline_misses_10ms": 0,
+  "watchdog_events_50ms": 0,
+  "latency_ms": {
+    "mean": 2.5,
+    "p95": 2.5,
+    "max": 2.5
+  },
+  "release_jitter_ms": {
+    "mean": 0.287,
+    "p95": 0.449,
+    "max": 0.451
+  },
+  "classes": [
+    847,
+    0,
+    153
+  ],
+  "queue_max": 8,
+  "assumed_inference_ms": 2.0,
+  "assumed_comms_ms": 0.5,
+  "memory_estimate_bytes": {
+    "queue": 512,
+    "weights_int8": 240,
+    "activations": 76
+  },
+  "note": "Assumed execution times; deterministic host simulation, not FreeRTOS/STM32 measurement.",
+  "host_inference_us_python": 37.9
+}
